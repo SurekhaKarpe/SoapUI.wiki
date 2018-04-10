@@ -21,6 +21,14 @@
 ### Security
 * Sensitive Information Exposure
 
+# Properties in SoapUI
+* TestCase level Properties Access
+* TestSuite level Properties Access
+* Project level Properties Access
+* Properties TestStep
+* Properties uploaded from external file
+* Properties Transfer testStep
+* Access Custom properties
 
 
 
